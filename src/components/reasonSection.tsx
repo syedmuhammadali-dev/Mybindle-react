@@ -5,7 +5,7 @@ import lastImgFull from "../assets/images/Stroke Body.png";
 
 const ReasonSection = () => {
   return (
-    <section className="bg-[#FF5349] min-h-[640px] rounded-3xl">
+    <section className="bg-[#FF5349]  rounded-3xl">
       {/* sub hero section */}
 
       <section className="flex flex-col md:flex-row justify-center items-center px-4 md:px-8 lg:px-16">
@@ -37,15 +37,15 @@ const ReasonSection = () => {
           <img
             src={lastImgHalf}
             alt="payment phone image"
-            style={{ width: "300px" }}
+            className="w-40 sm:w-[220px] lg:w-[250px]"
+            style={{ marginBottom: "0" }}
           />
-          <div>
-            <img
-              src={lastImgFull}
-              alt="thank you phone image"
-              style={{ width: "300px" }}
-            />
-          </div>
+
+          <img
+            src={lastImgFull}
+            alt="thank you phone image"
+            className="w-[165px] sm:w-[220px] lg:w-[250px]"
+          />
         </div>
       </section>
     </section>
